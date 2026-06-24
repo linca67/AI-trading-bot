@@ -1,0 +1,2 @@
+# AI-trading-bot
+perps
